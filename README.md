@@ -87,23 +87,4 @@ The app will run at `http://localhost:3000`.
 - Mobile app version
 - Kitchen display system
 
-## 🤝 Contributing
 
-1. Fork the repository
-2. Create a feature branch: `git checkout -b feature/your-feature`
-3. Commit your changes: `git commit -m "Add your feature"`
-4. Push to the branch: `git push origin feature/your-feature`
-5. Open a Pull Request
-
-## 📄 License
-
-This project is licensed under the [MIT License](LICENSE).
-
-## 👤 Author
-
-**[Your Name]**
-GitHub: [@2303A51648](https://github.com/2303A51648)
-
----
-
-⭐ If you found this project useful, please give it a star!
